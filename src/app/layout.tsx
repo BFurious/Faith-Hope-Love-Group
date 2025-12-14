@@ -2,6 +2,7 @@ import React from "react";
 import "./globals.css";
 import { Inter } from "next/font/google";
 import { Metadata, Viewport } from "next";
+import { Analytics } from "@vercel/analytics/next";
 import FloatingSocialShareWrapper from "@/components/FloatingSocialShareWrapper";
 import FloatingContactButton from "@/components/FloatingContactButton";
 
@@ -203,6 +204,7 @@ export default function RootLayout({
           <FloatingSocialShareWrapper />
           <FloatingContactButton />
         </div>
+        <Analytics />
       </body>
     </html>
   );
